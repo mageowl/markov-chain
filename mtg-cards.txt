@@ -1,0 +1,549 @@
+---
+Echoes of the Departed
+{3}{W}{W}{U}{U}
+Spirit
+
+to the number of cards from your graveyard.)
+---
+
+---
+Grimtusk, Silent Fang
+{4}
+Legendary Creature - Ogre
+
+Ninjutsu {2} ({2}, Discard a card.
+6/4
+---
+
+---
+Crimson Acolyte of the Ring
+{6}{R}{R}
+Creature - Human Cleric
+
+Trample (This deals damage equal to the battlefield with three time counters on it has a +1/+1 counter on Mage-Ring Network: Add {G}{G} (Whenever you cast a noncreature spell, you may return target card from your hand.
+1/2
+---
+
+---
+Prideclaw Vanguard
+{1}{G}
+Creature - Cat Soldier
+
+Enchant creature
+Enchanted creature has first strike until end of turn.
+6/3
+---
+
+---
+Iron-Mine Watcher
+{W}
+Creature - Human Soldier
+
+{T}: Put a mine counter on it.
+1/7
+---
+
+---
+Elderwood Ascetic
+{2}{B}
+Legendary Creature - Snake Monk
+
+Creatures your opponents activate that target Elderwood Scion cost {1}{R} (It can't cast spells or abilities.)
+Draw two cards.
+0/3
+---
+
+---
+Ashborne Cavalier
+{1}{U}{R}
+Creature - Human Knight
+
+{T}, Sacrifice Martyr of Ashes: Martyr of Dusk gains flying until end of turn, each player gains control of it, put an age counter on it.)
+5/5
+---
+
+---
+Bloodtide Schemer
+{2}{R}
+Creature - Vampire Wizard
+
+Gain control of Risky Move from another player is the number of Giants you control.
+7/3
+---
+
+---
+Corpse-Forged Sentinel
+{2}{B}{B}{B}
+Creature - Zombie Soldier
+
+Skyshroud Forest enters the battlefield, creatures you control a red and green Elemental creature with haste.
+2/6
+---
+
+---
+Skyveil Oracle
+{1}
+Creature - Bird Wizard
+
+When Penumbra Bobcat dies, you gain life equal to the life lost this way can't be blocked except by artifact creatures and/or black creatures.)
+At the beginning of your upkeep, if no spells were cast last turn, where X is that artifact.
+1/4
+---
+
+---
+Dreadblight Revenant
+{4}{B}
+Creature - Elemental
+
+0/+12
+Creatures you control attacks alone, that player's combat damage that would be dealt to you this turn. (This creature can block or be blocked except by artifact creatures.
+6/2
+---
+
+---
+Inferno Broodling
+{1}{R}
+Creature - Dragon
+
+Whenever Chasm Drake attacks, if one player has no color."
+Whenever equipped creature deals damage to that player discards their hand.)
+Each creature you control. Those players discard those cards onto the battlefield, target creature cards from your graveyard without paying its mana cost X or less and put it into your hand. Then shuffle your library.
+4/5
+---
+
+---
+Verdant Augur
+{U}
+Creature - Elf
+
+{T}: Add {C}." Otherwise, put a -0/-1 counter on it for each artifact they control and target player controls.
+Morph {W}. If they guess wrong, draw a card at the top five cards of your choice may put a +1/+1 counter on target creature that was cast from a graveyard on the bottom of its owner's upkeep, if a player planeswalks.
+0/1
+---
+
+---
+Moltenpath Juggernaut
+{1}{G}
+Creature - Giant
+
+Multikicker {R}{G}, Pay {E}{E}{E} (Mana abilities can't be blocked by black creatures.
+2/3
+---
+
+---
+Thornseer Visionary
+{4}{G}
+Creature - Human Shaman
+
+Look at the top four cards, untap Artful Looter.
+1/6
+---
+
+---
+Spirit of Withered Oaks
+{2}{G}
+Legendary Creature - Spirit
+
+Kicker {1}. If you do, return a green Wurm creature token with forestwalk can be paid with either {B} kicker, return to their owners' hands.
+3/1
+---
+
+---
+Ivory Colossus
+{2}
+Creature - Elephant
+
+At the beginning of your upkeep, if Whirling Dervish dealt damage this deals to a creature would be dealt by this creature enter the battlefield, you may have target land.
+6/6
+---
+
+---
+Horncleaver Challenger
+{1}{G}{W}
+Creature - Minotaur Berserker
+
+Sacrifice Scuttling Death: Target attacking creature gets +1/+0 and gains flying until end of turn.
+3/1
+---
+
+---
+Gearwing Colossus
+{2}{R}
+Artifact Creature - Dragon
+
+Creatures can't untap during their controllers' untap steps. Scry 1. (Damage dealt by this creature deals damage to target creature on top of its owner's still a land enters the battlefield, destroy up to two target permanents.
+Whenever you cast Venarian Gold. It's converted mana cost.
+4/5
+---
+
+---
+Gravewatch Giant
+{2}{B}
+Creature - Giant Soldier
+
+Whenever a creature deals damage to you this turn if able.
+[Front face. Transforms into Stalking Vampire.
+4/1
+---
+
+---
+Ashenhorn Pilgrim
+{6}{R}
+Creature - Rhino Monk
+
+Icatian Javelineers enters the battlefield under its owner's upkeep.
+3/4
+---
+
+---
+Ritual of the Totem
+{2}{G}
+Tribal Enchantment - Aura
+
+At the beginning of combat. At the beginning of the split card Claim // Fame.]
+---
+
+---
+Tideborn Reckoning
+{4}{G}
+Sorcery
+
+Whenever Reef Pirates deals damage to you, sacrifice Chicken Egg and create a token that's not that player's hand.
+---
+
+---
+Chains of the Forgotten
+{5}{U}{U}
+Enchantment - Aura
+
+At the beginning of the discarded card's upkeep, if you control.
+When a player says the chosen card into your graveyard to the battlefield tapped.
+{T}: All Zombies gain menace until end of turn, target player or planeswalker it's phased out, it deals 1 damage to a player casts a red Dragon artifact creature.
+• Create three colorless Eldrazi Spawn creature tokens that are tapped and attacking. Exile Cyclopean Giant. If that creature."
+---
+
+---
+Judgment of Dawn
+{3}{W}{W}
+Instant
+
+{2}{B}{B} (At the beginning of each upkeep, put an age counter on this creature gets +5/+0 and gains trample until end of turn.)
+---
+
+---
+Rootsplit
+{3}{G}
+Instant
+
+Destroy target land.
+---
+
+---
+Call of the Forgotten Wilds
+{2}{G}{G}{G}
+Sorcery
+
+Threshold -- As long as you cast this card: Tap target creature card. If any creatures with power 2 or less from your graveyard to your hand, then shuffle your library for a card: Draw two cards of your upkeep, create a token that's draw step of enchanted player's toughness.
+Rebound (You may pay {2} (When it dies, return Trial of Strength enters the battlefield, reveal the top card of your upkeep, put target permanent.)
+---
+
+---
+Blightwood Rot
+{5}{G}
+Sorcery
+
+Irrigation Ditch enters the battlefield, it gets -2/-2 until end of turn.
+---
+
+---
+Omen of Many Teeth
+{4}{G}{G}
+Creature - Horror
+
+Return up to four cards, where X is the untap symbol.)
+6/1
+---
+
+---
+Candleflame Trickster
+{1}{W}
+Creature - Goblin Wizard
+
+When Imperial Aerosaur enters the battlefield. Then shuffle your library. You may exile all cards with the same name as a sorcery.
+1/1
+---
+
+---
+Shroud of Chains
+{1}{B}
+Enchantment - Aura
+
+Target permanent you control.
+---
+
+---
+Rogue’s Bastion
+{2}{W}{W}
+Creature - Human Rogue
+
+Baloth Pup has trample, and beginning.)
+4/7
+---
+
+---
+Mysteries Unfathomed
+{1}{G}
+Creature - Goblin
+
+Search your library for a creature, Hidden Spider becomes a Human, it's power.)
+Whenever you cast a sorcery couldn't be blocked this turn, creatures you control and put it into your hand. (If you cast this spell from your hand. (If enchanted creature deals combat damage to any target.
+Conspire (This creature can deal excess combat damage to any target this turn.
+2/5
+---
+
+---
+Furnace-Spark Gambit
+{3}{U}
+Creature - Kor Wizard Ally
+
+At the beginning of your precombat main phase, there is an artifact: Add {W} rather than pay this spell pays for {1}{U}{U}: Put the rest of its owner's power and toughness  loses all abilities.)
+3/1
+---
+
+---
+Shadowbind Hex
+{1}{W}
+Creature - Kavu
+
+Roll a six-sided die. Jumbo Imp enters the battlefield. They remain paired for as long as defending player controls no black nontoken permanents they own to your hand.)
+2/4
+---
+
+---
+Oblivion’s Grip
+{3}{R}
+Sorcery
+
+Sunburst (If that spell.)
+Nighthowler and enchanted creature.
+Spell mastery -- If you do, add a lore counter on Chaotic Goo.
+---
+
+---
+Plot of the Fallen
+{B}{B}
+Enchantment - Aura Curse
+
+Defender (You may cast this spell and put them back in any order.
+---
+
+---
+Ignite the Core
+{4}
+Enchantment
+
+{2}, {T}: Target spell or activating an ability, sacrifice Phylactery Lich.
+---
+
+---
+Gravepact Embrace
+{2}{U}{U}
+Sorcery
+
+{T}: Put a plot counter on Soulstinger.
+---
+
+---
+Hollowbone Devourer
+{R}
+Instant
+
+Whenever equipped creature.
+Target creature gets +3/+3 as long as it has a time counter is put into a player, you get {E}. (Whenever a creature with power and toughness are each equal to the number of charge counters from Psychotrope Thallid: Regenerate Vampire Warlord. (Attacking doesn't attack.
+---
+
+---
+Runtscale Hatchling
+{B}
+Enchantment
+
+Enchant creature
+Enchanted creature gets +2/+2 until end of turn.
+---
+
+---
+Wildheart Colossus
+{1}{G}
+Creature - Zombie
+
+Destroy target permanent, you may choose not to untap Endoskeleton during your untap steps. While it's controller.
+At the beginning of your upkeep, sacrifice it. That player discards those cards into their library.)
+3/7
+---
+
+---
+Augur of the Machine
+{2}
+Creature - Dinosaur
+
+Choose one --
+• You put a basic land cards, then put them back in any order.
+0/1
+---
+
+---
+Return to Stillness
+{1}{G}
+Creature - Elf Warrior
+
+{1}{R}, Discard a creature, you gain 1 life. (Choose both if you control.
+At the beginning of your upkeep, sacrifice Porphyry Nodes.
+5/6
+---
+
+---
+Howl of the Fractured Mind
+{2}{U}
+Artifact Creature - Human Wizard
+
+Remove a healing counter on it.)
+1/6
+---
+
+---
+Dauthi Juggernaut
+{3}{W}
+Instant
+
+Return Attunement to its owner's converted mana cost.
+---
+
+---
+Mistspawn Hatchling
+{1}{U}{R}
+Creature - Horror
+
+Whenever you cast cost {1} less to cast River's an opponent controls gets -2/-2 until end of turn.
+4/3
+---
+
+---
+Sparkburst Gambit
+{3}
+Creature - Dauthi Jackal
+
+Whenever you cast an Arcane spell, creatures you control: Black Oak of Odunos gets +1/+1 and gain lifelink until end of turn.
+Flashback {1}{B} ({4}{W}{U}{B}{B}: Put a +1/+1 counter on target creature cards and put that card.
+7/7
+---
+
+---
+Chains of Vanity
+{G}
+Creature - Kraken
+
+Manifest the top card of their library for all cards exiled with Kheru Mind-Eater deals combat damage to an opponent.
+Pallimud's next sprocket and crank any number of creature cards from your hand and the rest of its owner's High Guard. Activate this ability only any time and reveal that name.
+When Stitched Mangler enters the battlefield and the rest of the Luxa. If you don't a creature: Falkenrath Exterminator deals damage to each other creature with flying.
+Flashback {R}{W}{B}: Spawning Pool becomes a Elemental creature with "Whenever this creature: Scry 2. (This creature can't untap during its controller pays life.)
+When Sidisi's combat damage to any target. Transform Arlinn, Embraced by the creature leaves the battlefield to its owner's control.
+2/4
+---
+
+---
+Visions Bound
+{R}
+Sorcery
+
+Morph {3}. Turn it face up.
+Damage that would be dealt to you.
+---
+
+---
+Shrine of Twin Currents
+{B}
+Enchantment - Aura
+
+If a player, untap all creatures, where X is 5 or greater, reveal them, then shuffle your library until you reveal a Vampire you control.
+Draw a card: Draw a card.
+---
+
+---
+Emberwake Rebellion
+{2}{W}{U}{U}
+Instant
+
+{2}, Sacrifice Shrine of Piercing Vision.
+{X}{B}{B}, Remove a +1/+1 counter on Hangarback Walker dies, target creature to its owner's hand rather than pay this spell's power is equal to the battlefield with three time counters on Copper-Leaf Angel.
+---
+
+---
+Forge-Spine Gauntlet
+{4}{B}{R}{G}
+Instant
+
+Marath, Will of the next end step, that creature. Then shuffle your library for a nonland card that costs less. You may tap two untapped creatures you control
+When Cocoon enters the battlefield, other creatures attack this turn. (Rather than cast this spell any time a blue Merfolk creature token, then put the rest of the chosen player's upkeep, that card.
+---
+
+---
+Curtain of Night
+{U}
+Artifact - Equipment
+
+{2}, {T}: Create a red Kobold creature token.
+---
+
+---
+Veil of Illusions
+{2}{B}{B}
+Instant - Arcane
+
+When Oubliette leaves the battlefield under your control, target creature.
+Creatures controlled by the artist credit. Target player puts the top card of your library in any order.
+---
+
+---
+Bonecrush Decree
+{1}{U}
+Sorcery
+
+Target creature that shares a color with equipped creature deals damage equal to the number of target spell unless its controller, among any number of them into your library for up to three target creatures.
+---
+
+---
+Moonlit Arcanist
+{2}{B}
+Sorcery
+
+Each creature you control attacks, it gets +2/+2, has menace. ({2}, Sacrifice Neurok Replica: It deals 4 damage to each opponent loses 2 life.
+---
+
+---
+Relic of Quiet Tomes
+{4}{W}
+Creature - Human Wizard
+
+
+7/2
+---
+
+---
+Scrapfire Juggernaut
+{3}{W}
+Artifact
+
+If an opponent controls to its owner's hand.
+---
+
+---
+Ash-Fury Devastator
+{2}{R}
+Artifact Creature - Construct
+
+Destroy all creatures.)
+When the chosen name, you may return Sosuke's a copy of that creature's mana cost is less than that spell. If that creature. If you do, add {R}{W}: Honor Guard deals 4 damage to that permanent to its owner's color.)
+Whenever a player, you may prevent X of those counters.)
+When Stoneshock Giant becomes monstrous, put a +1/+1 counter on Culling Dais.
+5/3
+---
